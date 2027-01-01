@@ -233,5 +233,4 @@ if __name__ == '__main__':
     )
 
     print(f"Adversarial examples saved in subdirectories within: {output_directory}")
-    # You can now inspect the 'cw_adv_examples_categorized' directory
 
